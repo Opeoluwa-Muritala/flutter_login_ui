@@ -22,3 +22,5 @@ doc/api/
 .idea
 /.flutter-plugins
 /.flutter-plugins-dependencies
+config.bat
+node_modules
